@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="bed82404-095a-4481-ab07-1c3080f7fcf5" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.env" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/.name" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/flask5.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/main/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/main/forms.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/main/views.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/PRESENTACION-VPS.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/css/animate.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/css/bootstrap.min.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/css/etlinefont.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/css/font-awesome.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/css/magnific-popup.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/css/style.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/fonts/et-line.eot" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/fonts/et-line.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/fonts/et-line.ttf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/fonts/et-line.woff" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/fonts/fontawesome-webfont.eot" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/fonts/fontawesome-webfont.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/fonts/fontawesome-webfont.ttf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/fonts/fontawesome-webfont.woff" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/fonts/fontawesome-webfont.woff2" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/fonts/glyphicons-halflings-regular.eot" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/fonts/glyphicons-halflings-regular.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/fonts/glyphicons-halflings-regular.ttf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/fonts/glyphicons-halflings-regular.woff" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/fonts/glyphicons-halflings-regular.woff2" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/icon.ico" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/auto.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/auto2.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/auto3.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/auto4.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/clients-logo/1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/clients-logo/10.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/clients-logo/11.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/clients-logo/12.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/clients-logo/13.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/clients-logo/14.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/clients-logo/15.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/clients-logo/16.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/clients-logo/17.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/clients-logo/18.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/clients-logo/19.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/clients-logo/2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/clients-logo/20.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/clients-logo/21.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/clients-logo/3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/clients-logo/4.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/clients-logo/5.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/clients-logo/6.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/clients-logo/7.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/clients-logo/8.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/clients-logo/9.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/logo.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/page-header.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/parallax/contact.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/parallax/facts.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/parallax/facts1.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/parallax/skills.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/pattern.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/progress.gif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/slider/1.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/slider/2.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/slider/3.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/team/team1.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/team/team10.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/team/team2.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/team/team3.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/team/team4.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/team/team5.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/team/team6.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/team/team7.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/team/team8.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/team/team9.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/whatsapp.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/works/img1.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/works/img1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/works/img10.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/works/img11.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/works/img12.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/works/img12.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/works/img2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/works/img3.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/works/img3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/works/img4.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/works/img5.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/works/img6.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/works/img7.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/works/img8.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/works/img9.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/images/works/img9.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/js/bootstrap.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/js/custom.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/js/easing.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/js/jquery-1.11.1.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/js/jquery.appear.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/js/jquery.easypiechart.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/js/jquery.flexslider-min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/js/jquery.magnific-popup.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/js/jquery.mixitup.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/js/jquery.parallax-1.1.3.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/js/owl-carousel/AjaxLoader.gif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/js/owl-carousel/grabbing.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/js/owl-carousel/owl.carousel.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/js/owl-carousel/owl.carousel.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/js/owl-carousel/owl.theme.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/static/js/owl-carousel/owl.transitions.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/templates/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/templates/privacy.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="HTML File" />
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="FlaskConsoleOptions" custom-start-script="import sys; print('Python %s on %s' % (sys.version, sys.platform)); sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;from flask.cli import ScriptInfo, NoAppException&#10;for module in [&quot;main.py&quot;, &quot;wsgi.py&quot;, &quot;app.py&quot;]:&#10;    try: locals().update(ScriptInfo(app_import_path=module, create_app=None).load_app().make_shell_context()); print(&quot;\nFlask App: %s&quot; % app.import_name); break&#10;    except NoAppException: pass">
+    <envs>
+      <env key="FLASK_APP" value="app" />
+    </envs>
+    <option name="myCustomStartScript" value="import sys; print('Python %s on %s' % (sys.version, sys.platform)); sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;from flask.cli import ScriptInfo, NoAppException&#10;for module in [&quot;main.py&quot;, &quot;wsgi.py&quot;, &quot;app.py&quot;]:&#10;    try: locals().update(ScriptInfo(app_import_path=module, create_app=None).load_app().make_shell_context()); print(&quot;\nFlask App: %s&quot; % app.import_name); break&#10;    except NoAppException: pass" />
+    <option name="myEnvs">
+      <map>
+        <entry key="FLASK_APP" value="app" />
+      </map>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "munozmarlene0"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/munozmarlene0/flask5.git",
+    "accountId": "f2dd6ff2-3dee-421a-a776-5540b64b1a6f"
+  }
+}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="34B01Z5G2058aryRGvdvGnPEqpz" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
+    "Flask server.Flask (run.py).executor": "Run",
+    "Flask server.flask5.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.run.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "C:/Users/MARLENE/PycharmProjects/flask5",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager" selected="Flask server.flask5">
+    <configuration name="run" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="flask5" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/run.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Flask (run.py)" type="Python.FlaskServer" temporary="true" nameIsGenerated="true">
+      <module name="flask5" />
+      <option name="target" value="$PROJECT_DIR$/run.py" />
+      <option name="targetType" value="PATH" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="launchJavascriptDebuger" value="false" />
+      <method v="2" />
+    </configuration>
+    <configuration name="flask5" type="Python.FlaskServer">
+      <module name="flask5" />
+      <option name="target" value="$PROJECT_DIR$/app/__init__.py" />
+      <option name="targetType" value="PATH" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="launchJavascriptDebuger" value="false" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Flask server.Flask (run.py)" />
+        <item itemvalue="Python.run" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-b598e85cdad2-JavaScript-PY-252.25557.130" />
+        <option value="bundled-python-sdk-1bde30d8e611-7b97d883f26b-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.25557.130" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="bed82404-095a-4481-ab07-1c3080f7fcf5" name="Changes" comment="" />
+      <created>1760671443874</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1760671443874</updated>
+      <workItem from="1760671457220" duration="4692000" />
+      <workItem from="1760841163674" duration="5197000" />
+      <workItem from="1760849264486" duration="23000" />
+      <workItem from="1761012820225" duration="1247000" />
+      <workItem from="1761273812622" duration="1218000" />
+      <workItem from="1761358046614" duration="3338000" />
+      <workItem from="1761374628848" duration="1742000" />
+      <workItem from="1761534302506" duration="829000" />
+      <workItem from="1761782703536" duration="2495000" />
+      <workItem from="1761785653483" duration="259000" />
+      <workItem from="1761791034059" duration="98000" />
+      <workItem from="1761791236908" duration="2795000" />
+      <workItem from="1762987544296" duration="1330000" />
+      <workItem from="1762990084805" duration="2791000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/flask5$Flask__run_py_.coverage" NAME="Flask (run.py) Coverage Results" MODIFIED="1761274025560" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="" />
+    <SUITE FILE_PATH="coverage/flask5$flask5.coverage" NAME="flask5 Coverage Results" MODIFIED="1760841270155" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="" />
+    <SUITE FILE_PATH="coverage/flask5$run.coverage" NAME="run Coverage Results" MODIFIED="1760675569518" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+  </component>
+</project>
